@@ -1,0 +1,11 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+models/*.pt
+*.pt
+exports/
+demo_frame.ppm
+# Input videos are yours; keep them out of git.
+*.mp4
+*.mov
